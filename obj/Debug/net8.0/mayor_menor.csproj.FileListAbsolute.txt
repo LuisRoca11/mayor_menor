@@ -1,0 +1,14 @@
+/home/luis/Documentos/CSharp/mayor_menor/bin/Debug/net8.0/mayor_menor
+/home/luis/Documentos/CSharp/mayor_menor/bin/Debug/net8.0/mayor_menor.deps.json
+/home/luis/Documentos/CSharp/mayor_menor/bin/Debug/net8.0/mayor_menor.runtimeconfig.json
+/home/luis/Documentos/CSharp/mayor_menor/bin/Debug/net8.0/mayor_menor.dll
+/home/luis/Documentos/CSharp/mayor_menor/bin/Debug/net8.0/mayor_menor.pdb
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.GeneratedMSBuildEditorConfig.editorconfig
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.AssemblyInfoInputs.cache
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.AssemblyInfo.cs
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.csproj.CoreCompileInputs.cache
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.dll
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/refint/mayor_menor.dll
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.pdb
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/mayor_menor.genruntimeconfig.cache
+/home/luis/Documentos/CSharp/mayor_menor/obj/Debug/net8.0/ref/mayor_menor.dll
